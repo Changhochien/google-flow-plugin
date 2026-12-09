@@ -33,7 +33,7 @@ Copy the `skills/google-flow/` folder into your project's `.agents/skills/` dire
 
 ## Key Workflows Included
 
-- **Image Generation (`0 credits` on PRO):** `Nano Banana 2.1`, `Nano Banana Pro`, and `Nano Banana 2 Lite`, aspect ratios (`16:9`, `4:3`, `1:1`, `3:4`, `9:16`), thinking levels, batch counts (`x1`–`x4`), and `1K` / `2K` downloads.
+- **Image Generation (`0 credits` on PRO):** `Nano Banana 3` (default; native `2k`, up to 14 references), `Nano Banana 2.1` and `Nano Banana 2 Lite` (`Nano Banana Pro` retires 2026-12-22), aspect ratios `1:8` to `8:1`, thinking levels, batch counts (`x1`–`x4`), object-level edits and transparent-PNG extraction, and `1K` / `2K` / `4K` downloads.
 - **Character Creation (`Portrait` + `Create body`):** Clean neutral-lit portraits, full-body wardrobe locks linked to the portrait, and lookalike derivation via character `Ingredients`.
 - **Spatial & Set Consistency:** Full-frame ultra-wide (`14mm`–`21mm`) empty interior establishing shots and `180°` reverse-angle pairs (avoiding cutaway/diorama framing bleed).
 - **Video Shots & Scenes:** `Animate`, `Video` → `Frames` (`Start`/`End` keyframes for camera transitions), `Ingredients` mode, credit confirmation before generation, and `Scenes` timeline assembly/export.
